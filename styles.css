@@ -737,6 +737,48 @@ em { font-style: italic; color: var(--gold-2); font-family: 'Instrument Serif', 
 .decision__contact a:hover { color: var(--gold); }
 
 /* ============================================================
+   PROJECT BRIEF + BENEFITS
+============================================================ */
+.section--brief,
+.section--benefits {
+  border-top: 1px solid var(--line);
+  background: linear-gradient(180deg, transparent, rgba(200,169,113,0.02));
+}
+
+.brief-grid,
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+@media (max-width: 900px) {
+  .brief-grid,
+  .benefits-grid { grid-template-columns: 1fr; }
+}
+
+.brief-card,
+.benefit-card {
+  background: var(--ink-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+.brief-card h3,
+.benefit-card h3 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+.brief-card ul,
+.benefit-card ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--mute);
+  display: grid;
+  gap: 10px;
+  line-height: 1.5;
+}
+
+/* ============================================================
    MODAL — full candidate profile
 ============================================================ */
 .modal {

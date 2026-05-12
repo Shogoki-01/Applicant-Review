@@ -1,5 +1,11 @@
 /* ============================================================
    Candidate roster — synthesized from CV uploads, Q2 2026
+   Fit score rubric (updated to latest JD):
+   - Core property management experience (3+ yrs) & ownership breadth
+   - PM software fluency (AppFolio/Buildium/Yardi/Hostaway/Guesty/etc.)
+   - Bilingual English/Spanish communication strength
+   - Airbnb + HOA coordination exposure
+   - After-hours readiness for owner-facing urgent support
 ============================================================ */
 
 const CANDIDATES = [
@@ -15,7 +21,7 @@ const CANDIDATES = [
     role: 'Property Manager · Leasing · Accounting',
     tracks: ['leasing', 'maintenance', 'accounting', 'senior'],
     experienceYears: 12,
-    fit: 96,
+    fit: 97,
     avatarGradient: ['#C8A971', '#7A5F30'],
     pitch: 'The most senior candidate in the cohort. Has run a 750+ unit portfolio end-to-end remotely — leasing, AppFolio/Rent Manager accounting, AP/AR, bank reconciliations, and a team of 6 handymen + 4 cleaning crews. Comfortable as a player-coach.',
     tools: ['AppFolio', 'Rent Manager', 'QuickBooks', 'Salesforce', 'HubSpot', 'LeadSimple', 'Asana', 'Monday', 'ClickUp', 'Slack', 'Zoom'],
@@ -76,7 +82,7 @@ const CANDIDATES = [
     role: 'Property Manager · Maintenance · Leasing',
     tracks: ['leasing', 'maintenance', 'senior'],
     experienceYears: 18,
-    fit: 92,
+    fit: 94,
     avatarGradient: ['#B8956A', '#6B5028'],
     pitch: 'Deep PM software fluency across all three major platforms. Has personally managed portfolios of 51, 67, 81, and 100 units onsite, then transitioned to fully-remote PM in 2021. Reduced maintenance costs 15% and downtime 20% in recent roles.',
     tools: ['Yardi Voyager', 'AppFolio', 'Buildium'],
@@ -142,7 +148,7 @@ const CANDIDATES = [
     role: 'Operations · Maintenance · Guest Comms',
     tracks: ['leasing', 'maintenance'],
     experienceYears: 7,
-    fit: 89,
+    fit: 93,
     avatarGradient: ['#C8A971', '#8A6D3B'],
     pitch: 'The cohort\'s strongest short-term-rental + construction-coordination operator. Has personally managed work-order lifecycle for Century 21, HomeRiver Group, and Northsight — including the photo upload + verification step that keeps owners off your back.',
     tools: ['AppFolio (basic)', 'Stessa', 'Guesty', 'QuickBooks', 'Airbnb', 'Vrbo', 'Monday.com', 'ClickUp', 'Zendesk', 'HubSpot', 'Salesforce'],
@@ -208,7 +214,7 @@ const CANDIDATES = [
     role: 'Maintenance · Vendor management · Tenant comms',
     tracks: ['maintenance'],
     experienceYears: 9,
-    fit: 88,
+    fit: 90,
     avatarGradient: ['#C8A971', '#7A5F30'],
     pitch: 'Native-level English (schooled in Arizona) and 5+ years of Century 21 maintenance dispatching. Knows the $250-owner-approval workflow, HVAC troubleshooting, multi-state turnover, and the security-deposit deduction process cold.',
     tools: ['Buildium', 'AppFolio', 'Microsoft Office'],
@@ -270,7 +276,7 @@ const CANDIDATES = [
     role: 'Bookkeeping · AP/AR · Financial reporting',
     tracks: ['accounting'],
     experienceYears: 14,
-    fit: 87,
+    fit: 82,
     avatarGradient: ['#B8956A', '#6B5028'],
     pitch: 'The cohort\'s strongest pure-bookkeeping candidate, with the most recent role specifically running books for three San Diego property entities — including Airbnb TOT reporting, 1099 filings, workers\' comp audits, and the W-9/subcontractor compliance work most PM teams hate.',
     tools: ['QuickBooks', 'Zoho Invoicing', 'SAP', 'Oracle NetSuite', 'Power BI', 'SQL', 'Excel (advanced)'],
@@ -332,7 +338,7 @@ const CANDIDATES = [
     role: 'Leasing · Applicant pipeline · Compliance docs',
     tracks: ['leasing'],
     experienceYears: 5,
-    fit: 84,
+    fit: 86,
     avatarGradient: ['#D9BC84', '#8A6D3B'],
     pitch: 'Specialist in leasing-pipeline operations. Managed 25–40 active applicants at a time, did 40–60 follow-ups per week, and processed 15–25 applications per month with eligibility verification. Fair Housing certified.',
     tools: ['AppFolio', 'Jenark', 'Citrix', 'HubSpot', 'Monday.com', 'DocuSign', 'Notion', 'Slack', 'Canva'],
@@ -391,7 +397,7 @@ const CANDIDATES = [
     role: 'Leasing · Admin · Marketing',
     tracks: ['leasing', 'maintenance'],
     experienceYears: 3,
-    fit: 79,
+    fit: 80,
     avatarGradient: ['#C8A971', '#9C7B3E'],
     pitch: 'Lighter resume than the rest of the cohort, but currently working inside a Fresno PM company across single-family, four-plex, 10–25 unit complexes, and Airbnbs. Most affordable seat if you want junior leasing/admin support to free up senior time.',
     tools: ['AppFolio', 'Airbnb', 'Zillow', 'Drivebuy Technologies', 'Matterport', 'Excel'],
